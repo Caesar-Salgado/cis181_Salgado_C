@@ -1,0 +1,57 @@
+   /* 3. Lower Content Area (Statement + 2x2 Painting Grid) */
+    .lower-content {
+      padding: 0 35px; /* Horizontal inset matching the wireframe */
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+
+    .statement-banner {
+      background-color: #e4e4e4;
+      border: 1px solid #333;
+      padding: 25px 20px;
+      text-align: center;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    /* 2x2 Painting Grid */
+    .paintings-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px 45px; /* 25px row gap, 45px column gap */
+    }
+
+    .painting-card {
+      background-color: #e4e4e4;
+      border: 1px solid #333;
+      height: 185px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .painting-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+
+    /* Responsive layout for smaller screens */
+    @media (max-width: 700px) {
+      nav {
+        flex-wrap: wrap;
+      }
+      .lower-content {
+        padding: 0;
+      }
+      .progress-slideshow {
+        grid-template-columns: 35px 1fr 35px;
+      }
+      .paintings-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+    }

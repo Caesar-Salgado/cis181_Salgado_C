@@ -1,0 +1,114 @@
+
+
+    /*  Bio Section  */
+    .bio-grid {
+      display: grid;
+      grid-template-columns: 35% 1fr;
+      gap: 35px;
+      align-items: start;
+      padding: 0 20px; 
+    }
+
+    /* Photo of Me */
+    .photo-box {
+      background-color: #f4cccc;
+      border: 1px solid #333;
+      height: 450px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* About Me + Contacts/Links */
+    .right-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+
+    .info-box {
+      background-color: #f4dfcc; 
+      border: 1px solid #333;
+      padding: 25px;
+      min-height: 212px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      line-height: 1.6;
+    }
+
+    .info-box h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .contacts-list {
+      list-style: none;
+      text-align: center;
+    }
+
+    .contacts-list li {
+      margin: 6px 0;
+    }
+
+    .contacts-list a {
+      color: #111;
+      text-decoration: underline;
+    }
+
+    /* Resume PDF Reader */
+    .resume-section {
+      padding: 0 20px;
+    }
+
+    .resume-box {
+      background-color: #add4e4;
+      border: 1px solid #333;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .resume-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .resume-header a {
+      font-size: 14px;
+      font-weight: normal;
+      color: #111;
+    }
+
+    .pdf-viewer {
+      width: 100%;
+      height: 750px;
+      border: 1px solid #333;
+      background-color: #fff;
+    }
+
+    /* Responsive layout for smaller screens */
+    @media (max-width: 700px) {
+      nav {
+        flex-wrap: wrap;
+      }
+      .bio-grid {
+        grid-template-columns: 1fr;
+        padding: 0;
+      }
+      .resume-section {
+        padding: 0;
+      }
+    }

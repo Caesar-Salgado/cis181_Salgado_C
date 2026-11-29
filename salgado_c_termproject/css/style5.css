@@ -1,0 +1,56 @@
+
+    /* Inner Content Wrapper (Horizontal margins matching wireframe) */
+    .watercolor-content {
+      padding: 0 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .slide {
+      display: none;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      animation: fade 0.8s ease-in-out;
+    }
+
+    /* 3. Bottom Row: 4 Vertical Watercolor Cards */
+    .four-card-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+    }
+
+    .watercolor-card {
+      background-color: #d0e0cf;
+      border: 1px solid #333;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .watercolor-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    /* Responsive layout for smaller screens */
+    @media (max-width: 750px) {
+      nav {
+        flex-wrap: wrap;
+      }
+      .watercolor-content {
+        padding: 0;
+      }
+      .progress-slideshow {
+        grid-template-columns: 35px 1fr 35px;
+      }
+      .four-card-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+    }
