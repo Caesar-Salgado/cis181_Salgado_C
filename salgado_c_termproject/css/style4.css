@@ -19,13 +19,13 @@
     .paintings-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 25px 45px; /* 25px row gap, 45px column gap */
+      gap: 25px 45px; 
     }
 
     .painting-card {
       background-color: #e4e4e4;
       border: 1px solid #333;
-      height: 185px;
+      height: 400px;
       display: flex;
       align-items: center;
       justify-content: center;

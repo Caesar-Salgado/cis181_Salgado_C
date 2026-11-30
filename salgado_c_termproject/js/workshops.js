@@ -1,8 +1,9 @@
 // Array of captions matching the order of your <img> slides
     const footnotes = [
-      '"Mountain Valley" — Plein air oil on canvas, 16" x 20"',
-      '"Highland Mist" — Watercolor on cold-press paper, 11" x 14"',
-      '"Winter Ridge" — Vine charcoal on toned paper, 18" x 24"'
+      '"Old Town" — Plein Air Oil on Panel, 8" x 10"',
+      '"Glen Forest" — Plein Air Oil on Panel, 8" x 10"',
+      '"Garden" — Plein Air Oil on Panel, 8" x 10"',
+      '"Humboldt Park" — Plein Air Oil on Panel, 8" x 10"'
     ];
 
     let currentIndex = 0;
