@@ -1,6 +1,6 @@
-   /* 3. Lower Content Area (Statement + 2x2 Painting Grid) */
+   /* Lower Content Area */
     .lower-content {
-      padding: 0 35px; /* Horizontal inset matching the wireframe */
+      padding: 0 35px;
       display: flex;
       flex-direction: column;
       gap: 25px;

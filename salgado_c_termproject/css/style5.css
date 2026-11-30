@@ -1,5 +1,5 @@
 
-    /* Inner Content Wrapper (Horizontal margins matching wireframe) */
+    /* Inner Content Wrapper */
     .watercolor-content {
       padding: 0 30px;
       display: flex;
@@ -15,7 +15,7 @@
       animation: fade 0.8s ease-in-out;
     }
 
-    /* 3. Bottom Row: 4 Vertical Watercolor Cards */
+    /* Bottom Row */
     .four-card-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
